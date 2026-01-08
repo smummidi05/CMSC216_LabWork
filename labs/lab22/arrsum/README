@@ -1,0 +1,5 @@
+cat arrsum_stack_driver.s arrsum_stack_iter.s > arrsum.s
+spim -f arrsum.s
+
+cat arrsum_stack_driver.s arrsum_stack_rec.s > arrsum.s
+spim -f arrsum.s

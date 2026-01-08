@@ -1,0 +1,38 @@
+
+Enter lower limit: 3
+==4070== Use of uninitialised value of size 8
+==4070==    at 0x4E93341: _IO_vfscanf (in /usr/lib64/libc-2.17.so)
+==4070==    by 0x4EA23EA: scanf (in /usr/lib64/libc-2.17.so)
+==4070==    by 0x400710: process (gp2.c:24)
+==4070==    by 0x40079B: main (gp2.c:36)
+==4070== 
+==4070== Invalid write of size 4
+==4070==    at 0x4E93341: _IO_vfscanf (in /usr/lib64/libc-2.17.so)
+==4070==    by 0x4EA23EA: scanf (in /usr/lib64/libc-2.17.so)
+==4070==    by 0x400710: process (gp2.c:24)
+==4070==    by 0x40079B: main (gp2.c:36)
+==4070==  Address 0x0 is not stack'd, malloc'd or (recently) free'd
+==4070== 
+==4070== 
+==4070== Process terminating with default action of signal 11 (SIGSEGV)
+==4070==  Access not within mapped region at address 0x0
+==4070==    at 0x4E93341: _IO_vfscanf (in /usr/lib64/libc-2.17.so)
+==4070==    by 0x4EA23EA: scanf (in /usr/lib64/libc-2.17.so)
+==4070==    by 0x400710: process (gp2.c:24)
+==4070==    by 0x40079B: main (gp2.c:36)
+==4070==  If you believe this happened as a result of a stack
+==4070==  overflow in your program's main thread (unlikely but
+==4070==  possible), you can try to increase the size of the
+==4070==  main thread stack using the --main-stacksize= flag.
+==4070==  The main thread stack size used in this run was 8388608.
+==4070== 
+==4070== HEAP SUMMARY:
+==4070==     in use at exit: 0 bytes in 0 blocks
+==4070==   total heap usage: 0 allocs, 0 frees, 0 bytes allocated
+==4070== 
+==4070== All heap blocks were freed -- no leaks are possible
+==4070== 
+==4070== Use --track-origins=yes to see where uninitialised values come from
+==4070== For lists of detected and suppressed errors, rerun with: -s
+==4070== ERROR SUMMARY: 2 errors from 2 contexts (suppressed: 0 from 0)
+Segmentation fault (core dumped)

@@ -1,0 +1,11 @@
+# Submit server .submit file for
+#  Course CMSC216-030X
+#  Project E3: Photo Album
+
+courseName=CMSC216-030X
+semester=202508
+projectNumber=E3
+courseKey=07fe0b4af5207626
+authentication.type=cas
+baseURL=https://submit.cs.umd.edu:443/fall2025
+submitURL=https://submit.cs.umd.edu:443/fall2025/eclipse/SubmitProjectViaEclipse
